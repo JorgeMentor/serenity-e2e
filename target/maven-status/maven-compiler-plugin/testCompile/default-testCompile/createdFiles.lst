@@ -1,0 +1,6 @@
+com\jorgito\qa\steps\PurchaseSteps$AcceptAlertIfPresent.class
+com\jorgito\qa\steps\PurchaseSteps.class
+com\jorgito\qa\model\Buyer.class
+com\jorgito\qa\ui\DemoblazePage.class
+com\jorgito\qa\RunCucumberTest.class
+com\jorgito\qa\tasks\OpenDemoblaze.class
